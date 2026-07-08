@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Komal Abhiram Chowdary Nalluri<br><br>🎓 Computer Science & Engineering student passionate about technology and continuous learning.<br><br>💻 Currently learning Java, Python, HTML, JavaScript, SQL, and Data Analytics while building projects to strengthen my problem-solving and development skills.<br><br>🚀 I enjoy exploring new technologies, contributing to open-source projects, and creating practical solutions through code.<br><br>📚 Always learning, always building, and always looking for opportunities to grow as a software developer.
+Hi, I'm Komal Abhiram Chowdary Nalluri<br><br>🎓 Computer Science & Engineering student passionate about technology and continuous learning.<br><br>💻 Currently learning Java, Python, HTML, JavaScript, SQL, and Data Analytics while building projects to strengthen my problem-solving and development skills.<br><br>🚀 I enjoy exploring new technologies, contributing to open-source projects, and creating practical solutions through code.<br><br>📚 Always learning, always building, and always looking for opportunities to grow as a software developer,.
 
 
 ## 🌐 Socials:
